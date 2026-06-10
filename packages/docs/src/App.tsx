@@ -22,7 +22,8 @@ const navItems: NavItem[] = [
 ];
 
 export default function App() {
-  const [activeSection, setActiveSection] = useState<string>('home');
+  const [view, setView] = useState<'home' | 'docs'>('home');
+  const [activeSection, setActiveSection] = useState<string>('intro');
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   // Configuration Playground state
@@ -58,11 +59,77 @@ export default function App() {
     reportDir: '.probe/reports'
   }, null, 2);
 
+  if (view === 'home') {
+    return (
+      <div className="home-container animate-fade-in" style={{ padding: '80px 24px', margin: '0 auto', width: '100vw', minHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+        <div className="home-hero">
+          <span className="hero-badge">v0.1.0 Alpha</span>
+          <h1>Autonomous E2E Testing<br />That <span>Heals Itself</span></h1>
+          <p>
+            Probe sits in your monorepo, observes your UI, records human interactions, and uses OpenAI to automatically repair broken locators on the fly.
+          </p>
+          <div className="home-cta-group">
+            <button className="btn-cta btn-cta--primary" onClick={() => setView('docs')}>
+              View Documentation <Terminal size={18} />
+            </button>
+            <button className="btn-cta btn-cta--secondary" onClick={() => { setView('docs'); setTimeout(() => handleNavClick('playground'), 50); }}>
+              Config Builder
+            </button>
+          </div>
+        </div>
+
+        {/* Dashboard Stats */}
+        <div className="stats-grid" style={{ marginTop: '40px' }}>
+          <div className="stat-card">
+            <span className="stat-value">98.4%</span>
+            <span className="stat-label">Recovery Rate</span>
+            <span className="stat-desc">Self-heals shifts and broken class structures automatically.</span>
+          </div>
+          <div className="stat-card">
+            <span className="stat-value">&lt; 1ms</span>
+            <span className="stat-label">Execution Delay</span>
+            <span className="stat-desc">Ultra-fast local replay powered by Playwright wrappers.</span>
+          </div>
+          <div className="stat-card">
+            <span className="stat-value">Zero</span>
+            <span className="stat-label">Flicker</span>
+            <span className="stat-desc">Optimized visual layout pipeline for clean interactions.</span>
+          </div>
+        </div>
+
+        {/* Simulated Showcase workflow */}
+        <div className="showcase-panel" style={{ marginTop: '40px' }}>
+          <div className="showcase-header">
+            <h3>Live Replay Simulation</h3>
+            <span className="showcase-badge">Healer Active</span>
+          </div>
+          <div className="showcase-visual">
+            <div className="showcase-visual-row">
+              <span className="showcase-step-num">Step 1</span>
+              <span className="showcase-step-action">Navigate to target application home</span>
+              <span className="showcase-step-status status--passed">PASSED</span>
+            </div>
+            <div className="showcase-visual-row">
+              <span className="showcase-step-num">Step 2</span>
+              <span className="showcase-step-action">Input client monthly income to field</span>
+              <span className="showcase-step-status status--passed">PASSED</span>
+            </div>
+            <div className="showcase-visual-row">
+              <span className="showcase-step-num">Step 3</span>
+              <span className="showcase-step-action">Click submit button</span>
+              <span className="showcase-step-status status--healed">HEALED (Selector Shifted)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="docs-layout animate-fade-in">
       {/* ─── Sidebar Navigation ────────────────────────── */}
       <aside className="docs-sidebar">
-        <div className="sidebar-header">
+        <div className="sidebar-header" style={{ cursor: 'pointer' }} onClick={() => setView('home')}>
           <div className="logo-icon">
             <Terminal size={22} />
           </div>
@@ -72,9 +139,15 @@ export default function App() {
           </div>
         </div>
 
+        <div style={{ padding: '0 14px 18px', borderBottom: '1px solid var(--color-border)', marginBottom: '18px' }}>
+          <button className="sidebar-nav-link" onClick={() => setView('home')} style={{ width: '100%', justifyContent: 'center', background: 'rgba(243, 244, 246, 0.03)' }}>
+            ← Back to Home
+          </button>
+        </div>
+
         <h3 className="sidebar-nav-title">Documentation</h3>
         <ul className="sidebar-nav-list">
-          {navItems.map(item => {
+          {navItems.filter(item => item.id !== 'home').map(item => {
             const Icon = item.icon;
             return (
               <li key={item.id}>
@@ -91,73 +164,7 @@ export default function App() {
         </ul>
       </aside>
 
-      {/* ─── Main Content ──────────────────────────────── */}
       <main className="docs-main">
-        {/* ─── Home Landing Page Section ───────────────── */}
-        <section id="home" className="docs-section">
-          <div className="home-container">
-            <div className="home-hero">
-              <span className="hero-badge">v0.1.0 Alpha</span>
-              <h1>Autonomous E2E Testing<br />That <span>Heals Itself</span></h1>
-              <p>
-                Probe sits in your monorepo, observes your UI, records human interactions, and uses OpenAI to automatically repair broken locators on the fly.
-              </p>
-              <div className="home-cta-group">
-                <button className="btn-cta btn-cta--primary" onClick={() => handleNavClick('intro')}>
-                  Get Started <Terminal size={18} />
-                </button>
-                <button className="btn-cta btn-cta--secondary" onClick={() => handleNavClick('playground')}>
-                  Generate Config
-                </button>
-              </div>
-            </div>
-
-            {/* Dashboard Stats */}
-            <div className="stats-grid">
-              <div className="stat-card">
-                <span className="stat-value">98.4%</span>
-                <span className="stat-label">Recovery Rate</span>
-                <span className="stat-desc">Self-heals shifts and broken class structures automatically.</span>
-              </div>
-              <div className="stat-card">
-                <span className="stat-value">&lt; 1ms</span>
-                <span className="stat-label">Execution Delay</span>
-                <span className="stat-desc">Ultra-fast local replay powered by Playwright wrappers.</span>
-              </div>
-              <div className="stat-card">
-                <span className="stat-value">Zero</span>
-                <span className="stat-label">Flicker</span>
-                <span className="stat-desc">Optimized visual layout pipeline for clean interactions.</span>
-              </div>
-            </div>
-
-            {/* Simulated Showcase workflow */}
-            <div className="showcase-panel">
-              <div className="showcase-header">
-                <h3>Live Replay Simulation</h3>
-                <span className="showcase-badge">Healer Active</span>
-              </div>
-              <div className="showcase-visual">
-                <div className="showcase-visual-row">
-                  <span className="showcase-step-num">Step 1</span>
-                  <span className="showcase-step-action">Navigate to target application home</span>
-                  <span className="showcase-step-status status--passed">PASSED</span>
-                </div>
-                <div className="showcase-visual-row">
-                  <span className="showcase-step-num">Step 2</span>
-                  <span className="showcase-step-action">Input client monthly income to field</span>
-                  <span className="showcase-step-status status--passed">PASSED</span>
-                </div>
-                <div className="showcase-visual-row">
-                  <span className="showcase-step-num">Step 3</span>
-                  <span className="showcase-step-action">Click submit button</span>
-                  <span className="showcase-step-status status--healed">HEALED (Selector Shifted)</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* ─── Intro Section ───────────────────────────── */}
         <section id="intro" className="docs-section">
           <h1>Probe E2E Testing Agent</h1>
