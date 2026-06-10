@@ -22,6 +22,14 @@
       {
         "command": "probe.showResults",
         "title": "Probe: Show Test Results"
+      },
+      {
+        "command": "probe.record",
+        "title": "Probe: Record New Test"
+      },
+      {
+        "command": "probe.replay",
+        "title": "Probe: Replay Test Flow"
       }
     ],
     "chatParticipants": [
@@ -39,6 +47,14 @@
           {
             "name": "status",
             "description": "Get last test run summary"
+          },
+          {
+            "name": "record",
+            "description": "Record a new test flow"
+          },
+          {
+            "name": "replay",
+            "description": "Replay a recorded test flow"
           }
         ]
       }
