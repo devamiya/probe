@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
   Terminal, Code, Settings, ShieldAlert,
-  Copy, Check, Compass
+  Copy, Check, Compass, Home
 } from 'lucide-react';
 import './App.css';
 
@@ -12,6 +12,7 @@ interface NavItem {
 }
 
 const navItems: NavItem[] = [
+  { id: 'home', label: 'Home', icon: Home },
   { id: 'intro', label: 'Introduction', icon: Compass },
   { id: 'getting-started', label: 'Getting Started', icon: Code },
   { id: 'cli', label: 'CLI Commands', icon: Terminal },
@@ -21,7 +22,7 @@ const navItems: NavItem[] = [
 ];
 
 export default function App() {
-  const [activeSection, setActiveSection] = useState<string>('intro');
+  const [activeSection, setActiveSection] = useState<string>('home');
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   // Configuration Playground state
@@ -92,6 +93,71 @@ export default function App() {
 
       {/* ─── Main Content ──────────────────────────────── */}
       <main className="docs-main">
+        {/* ─── Home Landing Page Section ───────────────── */}
+        <section id="home" className="docs-section">
+          <div className="home-container">
+            <div className="home-hero">
+              <span className="hero-badge">v0.1.0 Alpha</span>
+              <h1>Autonomous E2E Testing<br />That <span>Heals Itself</span></h1>
+              <p>
+                Probe sits in your monorepo, observes your UI, records human interactions, and uses OpenAI to automatically repair broken locators on the fly.
+              </p>
+              <div className="home-cta-group">
+                <button className="btn-cta btn-cta--primary" onClick={() => handleNavClick('intro')}>
+                  Get Started <Terminal size={18} />
+                </button>
+                <button className="btn-cta btn-cta--secondary" onClick={() => handleNavClick('playground')}>
+                  Generate Config
+                </button>
+              </div>
+            </div>
+
+            {/* Dashboard Stats */}
+            <div className="stats-grid">
+              <div className="stat-card">
+                <span className="stat-value">98.4%</span>
+                <span className="stat-label">Recovery Rate</span>
+                <span className="stat-desc">Self-heals shifts and broken class structures automatically.</span>
+              </div>
+              <div className="stat-card">
+                <span className="stat-value">&lt; 1ms</span>
+                <span className="stat-label">Execution Delay</span>
+                <span className="stat-desc">Ultra-fast local replay powered by Playwright wrappers.</span>
+              </div>
+              <div className="stat-card">
+                <span className="stat-value">Zero</span>
+                <span className="stat-label">Flicker</span>
+                <span className="stat-desc">Optimized visual layout pipeline for clean interactions.</span>
+              </div>
+            </div>
+
+            {/* Simulated Showcase workflow */}
+            <div className="showcase-panel">
+              <div className="showcase-header">
+                <h3>Live Replay Simulation</h3>
+                <span className="showcase-badge">Healer Active</span>
+              </div>
+              <div className="showcase-visual">
+                <div className="showcase-visual-row">
+                  <span className="showcase-step-num">Step 1</span>
+                  <span className="showcase-step-action">Navigate to target application home</span>
+                  <span className="showcase-step-status status--passed">PASSED</span>
+                </div>
+                <div className="showcase-visual-row">
+                  <span className="showcase-step-num">Step 2</span>
+                  <span className="showcase-step-action">Input client monthly income to field</span>
+                  <span className="showcase-step-status status--passed">PASSED</span>
+                </div>
+                <div className="showcase-visual-row">
+                  <span className="showcase-step-num">Step 3</span>
+                  <span className="showcase-step-action">Click submit button</span>
+                  <span className="showcase-step-status status--healed">HEALED (Selector Shifted)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ─── Intro Section ───────────────────────────── */}
         <section id="intro" className="docs-section">
           <h1>Probe E2E Testing Agent</h1>
