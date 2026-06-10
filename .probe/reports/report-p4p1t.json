@@ -1,0 +1,34 @@
+{
+  "id": "p4p1t",
+  "flowName": "my-tenth-flow",
+  "mode": "replay",
+  "startedAt": "2026-06-09T22:43:21.607Z",
+  "completedAt": "2026-06-09T22:43:22.410Z",
+  "duration": 802,
+  "steps": [
+    {
+      "stepId": "recorded-1-odebzp",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "img"
+      },
+      "success": true,
+      "duration": 802,
+      "screenshot": ".probe/reports/step-oyzji-1.png",
+      "healed": false
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "healed": 0,
+    "skipped": 0
+  },
+  "issues": [],
+  "screenshots": [
+    ".probe/reports/step-oyzji-1.png"
+  ],
+  "aiReasoning": []
+}

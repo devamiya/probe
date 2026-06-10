@@ -1,0 +1,39 @@
+{
+  "name": "@probe/vscode",
+  "displayName": "Probe AI E2E Tester",
+  "description": "Enterprise-grade autonomous E2E testing agent for your workspace.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Testing"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "probe.runTest",
+        "title": "Probe: Run Autonomous Test"
+      },
+      {
+        "command": "probe.showResults",
+        "title": "Probe: Show Test Results"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "tsup src/extension.ts --format cjs --external vscode",
+    "watch": "tsup src/extension.ts --format cjs --watch --external vscode"
+  },
+  "dependencies": {
+    "@probe/core": "*"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.90.0"
+  }
+}

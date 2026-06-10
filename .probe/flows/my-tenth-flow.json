@@ -1,0 +1,31 @@
+{
+  "id": "oyzji",
+  "name": "my-tenth-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T22:42:39.366Z",
+  "updatedAt": "2026-06-09T22:42:39.368Z",
+  "baseUrl": "https://chase.com",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [
+    {
+      "id": "recorded-1-odebzp",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "img"
+      },
+      "intent": "Click img img",
+      "element": {
+        "role": "button",
+        "name": "img",
+        "selector": "img"
+      }
+    }
+  ],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "orpo3z",
+  "flowName": "my-test-flow",
+  "mode": "replay",
+  "startedAt": "2026-06-09T22:00:54.552Z",
+  "completedAt": "2026-06-09T22:01:24.605Z",
+  "duration": 30053,
+  "steps": [
+    {
+      "stepId": "recorded-1-ckt4mg",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "#mode-tab-upload"
+      },
+      "success": false,
+      "duration": 30052,
+      "screenshot": ".probe/reports/heal-attempt-8nicgc-1.png",
+      "error": "page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#mode-tab-upload')\n",
+      "healed": false
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "passed": 0,
+    "failed": 1,
+    "healed": 0,
+    "skipped": 6
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "description": "Step 1 (click_element) failed: page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#mode-tab-upload')\n",
+      "stepOrder": 1,
+      "selector": "#mode-tab-upload",
+      "screenshot": ".probe/reports/heal-attempt-8nicgc-1.png"
+    }
+  ],
+  "screenshots": [
+    ".probe/reports/heal-attempt-8nicgc-1.png"
+  ],
+  "aiReasoning": []
+}

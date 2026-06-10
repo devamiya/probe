@@ -1,0 +1,20 @@
+{
+  "name": "@probe/core",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --watch --dts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "openai": "^4.76.0",
+    "zod": "^3.24.1",
+    "pino": "^9.6.0"
+  }
+}

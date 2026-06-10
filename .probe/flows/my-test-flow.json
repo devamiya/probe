@@ -1,0 +1,118 @@
+{
+  "id": "8nicgc",
+  "name": "my-test-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T21:57:16.948Z",
+  "updatedAt": "2026-06-09T21:57:16.950Z",
+  "baseUrl": "http://localhost:5173",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [
+    {
+      "id": "recorded-1-ckt4mg",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "#mode-tab-upload"
+      },
+      "intent": "Click button #mode-tab-upload",
+      "element": {
+        "role": "button",
+        "name": "#mode-tab-upload",
+        "selector": "#mode-tab-upload"
+      }
+    },
+    {
+      "id": "recorded-2-rke8e",
+      "order": 2,
+      "action": "type_text",
+      "params": {
+        "selector": "#file-input",
+        "text": "C:\\fakepath\\sample_bank_statement.pdf"
+      },
+      "intent": "Type into input #file-input",
+      "element": {
+        "role": "textbox",
+        "name": "#file-input",
+        "selector": "#file-input"
+      }
+    },
+    {
+      "id": "recorded-3-b1w8nh",
+      "order": 3,
+      "action": "click_element",
+      "params": {
+        "selector": "#risk-low"
+      },
+      "intent": "Click button #risk-low",
+      "element": {
+        "role": "button",
+        "name": "#risk-low",
+        "selector": "#risk-low"
+      }
+    },
+    {
+      "id": "recorded-4-y2m2xl",
+      "order": 4,
+      "action": "click_element",
+      "params": {
+        "selector": "#timeline-short"
+      },
+      "intent": "Click button #timeline-short",
+      "element": {
+        "role": "button",
+        "name": "#timeline-short",
+        "selector": "#timeline-short"
+      }
+    },
+    {
+      "id": "recorded-5-mwx1l",
+      "order": 5,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-name",
+        "text": "car"
+      },
+      "intent": "Type into input #goal-name",
+      "element": {
+        "role": "textbox",
+        "name": "#goal-name",
+        "selector": "#goal-name"
+      }
+    },
+    {
+      "id": "recorded-6-o96et",
+      "order": 6,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-amount",
+        "text": "30000"
+      },
+      "intent": "Type into input #goal-amount",
+      "element": {
+        "role": "textbox",
+        "name": "#goal-amount",
+        "selector": "#goal-amount"
+      }
+    },
+    {
+      "id": "recorded-7-2kl0n7",
+      "order": 7,
+      "action": "click_element",
+      "params": {
+        "selector": "#submit-btn"
+      },
+      "intent": "Click button #submit-btn",
+      "element": {
+        "role": "button",
+        "name": "#submit-btn",
+        "selector": "#submit-btn"
+      }
+    }
+  ],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}

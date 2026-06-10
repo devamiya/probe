@@ -1,0 +1,16 @@
+{
+  "id": "kt6b0h",
+  "name": "my-ninth-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T22:40:42.253Z",
+  "updatedAt": "2026-06-09T22:40:42.254Z",
+  "baseUrl": "https://chase.com",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}

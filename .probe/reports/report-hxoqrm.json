@@ -1,0 +1,115 @@
+{
+  "id": "hxoqrm",
+  "flowName": "my-test-flow",
+  "mode": "replay",
+  "startedAt": "2026-06-09T22:07:28.764Z",
+  "completedAt": "2026-06-09T22:07:52.155Z",
+  "duration": 23390,
+  "steps": [
+    {
+      "stepId": "recorded-1-ckt4mg",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "#mode-tab-upload"
+      },
+      "success": true,
+      "duration": 160,
+      "screenshot": ".probe/reports/step-8nicgc-1.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-2-rke8e",
+      "order": 2,
+      "action": "type_text",
+      "params": {
+        "selector": "#file-input",
+        "text": "C:\\fakepath\\sample_bank_statement.pdf"
+      },
+      "success": true,
+      "duration": 81,
+      "screenshot": ".probe/reports/step-8nicgc-2.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-3-b1w8nh",
+      "order": 3,
+      "action": "click_element",
+      "params": {
+        "selector": "#risk-low"
+      },
+      "success": true,
+      "duration": 95,
+      "screenshot": ".probe/reports/step-8nicgc-3.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-4-y2m2xl",
+      "order": 4,
+      "action": "click_element",
+      "params": {
+        "selector": "#timeline-short"
+      },
+      "success": true,
+      "duration": 105,
+      "screenshot": ".probe/reports/step-8nicgc-4.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-5-mwx1l",
+      "order": 5,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-name",
+        "text": "car"
+      },
+      "success": true,
+      "duration": 84,
+      "screenshot": ".probe/reports/step-8nicgc-5.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-6-o96et",
+      "order": 6,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-amount",
+        "text": "30000"
+      },
+      "success": true,
+      "duration": 84,
+      "screenshot": ".probe/reports/step-8nicgc-6.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-7-2kl0n7",
+      "order": 7,
+      "action": "click_element",
+      "params": {
+        "selector": "#submit-btn"
+      },
+      "success": true,
+      "duration": 22781,
+      "screenshot": ".probe/reports/step-8nicgc-7.png",
+      "healed": false
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "healed": 0,
+    "skipped": 0
+  },
+  "issues": [],
+  "screenshots": [
+    ".probe/reports/step-8nicgc-1.png",
+    ".probe/reports/step-8nicgc-2.png",
+    ".probe/reports/step-8nicgc-3.png",
+    ".probe/reports/step-8nicgc-4.png",
+    ".probe/reports/step-8nicgc-5.png",
+    ".probe/reports/step-8nicgc-6.png",
+    ".probe/reports/step-8nicgc-7.png"
+  ],
+  "aiReasoning": []
+}

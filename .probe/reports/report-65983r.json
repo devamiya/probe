@@ -1,0 +1,226 @@
+{
+  "id": "65983r",
+  "flowName": "my-second-flow",
+  "mode": "replay",
+  "startedAt": "2026-06-09T22:14:58.804Z",
+  "completedAt": "2026-06-09T22:15:00.140Z",
+  "duration": 1335,
+  "steps": [
+    {
+      "stepId": "recorded-1-xv37tc",
+      "order": 1,
+      "action": "type_text",
+      "params": {
+        "selector": "#fixed-income",
+        "text": "50000"
+      },
+      "success": true,
+      "duration": 80,
+      "screenshot": ".probe/reports/step-9oy7z-1.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-2-4c5lta",
+      "order": 2,
+      "action": "type_text",
+      "params": {
+        "selector": "#variable-income",
+        "text": "1500"
+      },
+      "success": true,
+      "duration": 63,
+      "screenshot": ".probe/reports/step-9oy7z-2.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-3-rlj2li",
+      "order": 3,
+      "action": "type_text",
+      "params": {
+        "selector": "#fixed-expenses",
+        "text": "2500"
+      },
+      "success": true,
+      "duration": 65,
+      "screenshot": ".probe/reports/step-9oy7z-3.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-4-e90s31",
+      "order": 4,
+      "action": "type_text",
+      "params": {
+        "selector": "#variable-expenses",
+        "text": "800"
+      },
+      "success": true,
+      "duration": 68,
+      "screenshot": ".probe/reports/step-9oy7z-4.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-5-yf5xw",
+      "order": 5,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-name-input",
+        "text": "12345"
+      },
+      "success": true,
+      "duration": 65,
+      "screenshot": ".probe/reports/step-9oy7z-5.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-6-xxyi5",
+      "order": 6,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-amount-input",
+        "text": "100"
+      },
+      "success": true,
+      "duration": 68,
+      "screenshot": ".probe/reports/step-9oy7z-6.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-7-9qrof",
+      "order": 7,
+      "action": "click_element",
+      "params": {
+        "selector": "#add-purchase-btn"
+      },
+      "success": true,
+      "duration": 140,
+      "screenshot": ".probe/reports/step-9oy7z-7.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-8-n5f3h",
+      "order": 8,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-name-input",
+        "text": "1200"
+      },
+      "success": true,
+      "duration": 81,
+      "screenshot": ".probe/reports/step-9oy7z-8.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-9-ft140u",
+      "order": 9,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-amount-input",
+        "text": "1991"
+      },
+      "success": true,
+      "duration": 82,
+      "screenshot": ".probe/reports/step-9oy7z-9.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-10-mea3h",
+      "order": 10,
+      "action": "click_element",
+      "params": {
+        "selector": "#add-purchase-btn"
+      },
+      "success": true,
+      "duration": 100,
+      "screenshot": ".probe/reports/step-9oy7z-10.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-11-0pepap",
+      "order": 11,
+      "action": "click_element",
+      "params": {
+        "selector": "#risk-low"
+      },
+      "success": true,
+      "duration": 96,
+      "screenshot": ".probe/reports/step-9oy7z-11.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-12-wjlvyp",
+      "order": 12,
+      "action": "click_element",
+      "params": {
+        "selector": "#timeline-medium"
+      },
+      "success": true,
+      "duration": 99,
+      "screenshot": ".probe/reports/step-9oy7z-12.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-13-upzaby",
+      "order": 13,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-name",
+        "text": "1000"
+      },
+      "success": true,
+      "duration": 67,
+      "screenshot": ".probe/reports/step-9oy7z-13.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-14-d41wlr",
+      "order": 14,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-amount",
+        "text": "40000"
+      },
+      "success": true,
+      "duration": 67,
+      "screenshot": ".probe/reports/step-9oy7z-14.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-15-y4jmqa",
+      "order": 15,
+      "action": "click_element",
+      "params": {
+        "selector": "#submit-btn"
+      },
+      "success": true,
+      "duration": 194,
+      "screenshot": ".probe/reports/step-9oy7z-15.png",
+      "healed": false
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "healed": 0,
+    "skipped": 0
+  },
+  "issues": [],
+  "screenshots": [
+    ".probe/reports/step-9oy7z-1.png",
+    ".probe/reports/step-9oy7z-2.png",
+    ".probe/reports/step-9oy7z-3.png",
+    ".probe/reports/step-9oy7z-4.png",
+    ".probe/reports/step-9oy7z-5.png",
+    ".probe/reports/step-9oy7z-6.png",
+    ".probe/reports/step-9oy7z-7.png",
+    ".probe/reports/step-9oy7z-8.png",
+    ".probe/reports/step-9oy7z-9.png",
+    ".probe/reports/step-9oy7z-10.png",
+    ".probe/reports/step-9oy7z-11.png",
+    ".probe/reports/step-9oy7z-12.png",
+    ".probe/reports/step-9oy7z-13.png",
+    ".probe/reports/step-9oy7z-14.png",
+    ".probe/reports/step-9oy7z-15.png"
+  ],
+  "aiReasoning": []
+}

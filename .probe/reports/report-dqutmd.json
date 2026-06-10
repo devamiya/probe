@@ -1,0 +1,19 @@
+{
+  "id": "dqutmd",
+  "flowName": "my-fifth-flow",
+  "mode": "replay",
+  "startedAt": "2026-06-09T22:34:44.077Z",
+  "completedAt": "2026-06-09T22:34:44.080Z",
+  "duration": 1,
+  "steps": [],
+  "summary": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "healed": 0,
+    "skipped": 0
+  },
+  "issues": [],
+  "screenshots": [],
+  "aiReasoning": []
+}

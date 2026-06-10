@@ -1,0 +1,237 @@
+{
+  "id": "9oy7z",
+  "name": "my-second-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T22:09:32.877Z",
+  "updatedAt": "2026-06-09T22:09:32.878Z",
+  "baseUrl": "http://localhost:5173",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [
+    {
+      "id": "recorded-1-xv37tc",
+      "order": 1,
+      "action": "type_text",
+      "params": {
+        "selector": "#fixed-income",
+        "text": "50000"
+      },
+      "intent": "Type into input #fixed-income",
+      "element": {
+        "role": "textbox",
+        "name": "#fixed-income",
+        "selector": "#fixed-income"
+      }
+    },
+    {
+      "id": "recorded-2-4c5lta",
+      "order": 2,
+      "action": "type_text",
+      "params": {
+        "selector": "#variable-income",
+        "text": "1500"
+      },
+      "intent": "Type into input #variable-income",
+      "element": {
+        "role": "textbox",
+        "name": "#variable-income",
+        "selector": "#variable-income"
+      }
+    },
+    {
+      "id": "recorded-3-rlj2li",
+      "order": 3,
+      "action": "type_text",
+      "params": {
+        "selector": "#fixed-expenses",
+        "text": "2500"
+      },
+      "intent": "Type into input #fixed-expenses",
+      "element": {
+        "role": "textbox",
+        "name": "#fixed-expenses",
+        "selector": "#fixed-expenses"
+      }
+    },
+    {
+      "id": "recorded-4-e90s31",
+      "order": 4,
+      "action": "type_text",
+      "params": {
+        "selector": "#variable-expenses",
+        "text": "800"
+      },
+      "intent": "Type into input #variable-expenses",
+      "element": {
+        "role": "textbox",
+        "name": "#variable-expenses",
+        "selector": "#variable-expenses"
+      }
+    },
+    {
+      "id": "recorded-5-yf5xw",
+      "order": 5,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-name-input",
+        "text": "12345"
+      },
+      "intent": "Type into input #purchase-name-input",
+      "element": {
+        "role": "textbox",
+        "name": "#purchase-name-input",
+        "selector": "#purchase-name-input"
+      }
+    },
+    {
+      "id": "recorded-6-xxyi5",
+      "order": 6,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-amount-input",
+        "text": "100"
+      },
+      "intent": "Type into input #purchase-amount-input",
+      "element": {
+        "role": "textbox",
+        "name": "#purchase-amount-input",
+        "selector": "#purchase-amount-input"
+      }
+    },
+    {
+      "id": "recorded-7-9qrof",
+      "order": 7,
+      "action": "click_element",
+      "params": {
+        "selector": "#add-purchase-btn"
+      },
+      "intent": "Click button #add-purchase-btn",
+      "element": {
+        "role": "button",
+        "name": "#add-purchase-btn",
+        "selector": "#add-purchase-btn"
+      }
+    },
+    {
+      "id": "recorded-8-n5f3h",
+      "order": 8,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-name-input",
+        "text": "1200"
+      },
+      "intent": "Type into input #purchase-name-input",
+      "element": {
+        "role": "textbox",
+        "name": "#purchase-name-input",
+        "selector": "#purchase-name-input"
+      }
+    },
+    {
+      "id": "recorded-9-ft140u",
+      "order": 9,
+      "action": "type_text",
+      "params": {
+        "selector": "#purchase-amount-input",
+        "text": "1991"
+      },
+      "intent": "Type into input #purchase-amount-input",
+      "element": {
+        "role": "textbox",
+        "name": "#purchase-amount-input",
+        "selector": "#purchase-amount-input"
+      }
+    },
+    {
+      "id": "recorded-10-mea3h",
+      "order": 10,
+      "action": "click_element",
+      "params": {
+        "selector": "#add-purchase-btn"
+      },
+      "intent": "Click button #add-purchase-btn",
+      "element": {
+        "role": "button",
+        "name": "#add-purchase-btn",
+        "selector": "#add-purchase-btn"
+      }
+    },
+    {
+      "id": "recorded-11-0pepap",
+      "order": 11,
+      "action": "click_element",
+      "params": {
+        "selector": "#risk-low"
+      },
+      "intent": "Click button #risk-low",
+      "element": {
+        "role": "button",
+        "name": "#risk-low",
+        "selector": "#risk-low"
+      }
+    },
+    {
+      "id": "recorded-12-wjlvyp",
+      "order": 12,
+      "action": "click_element",
+      "params": {
+        "selector": "#timeline-medium"
+      },
+      "intent": "Click button #timeline-medium",
+      "element": {
+        "role": "button",
+        "name": "#timeline-medium",
+        "selector": "#timeline-medium"
+      }
+    },
+    {
+      "id": "recorded-13-upzaby",
+      "order": 13,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-name",
+        "text": "1000"
+      },
+      "intent": "Type into input #goal-name",
+      "element": {
+        "role": "textbox",
+        "name": "#goal-name",
+        "selector": "#goal-name"
+      }
+    },
+    {
+      "id": "recorded-14-d41wlr",
+      "order": 14,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-amount",
+        "text": "40000"
+      },
+      "intent": "Type into input #goal-amount",
+      "element": {
+        "role": "textbox",
+        "name": "#goal-amount",
+        "selector": "#goal-amount"
+      }
+    },
+    {
+      "id": "recorded-15-y4jmqa",
+      "order": 15,
+      "action": "click_element",
+      "params": {
+        "selector": "#submit-btn"
+      },
+      "intent": "Click button #submit-btn",
+      "element": {
+        "role": "button",
+        "name": "#submit-btn",
+        "selector": "#submit-btn"
+      }
+    }
+  ],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}

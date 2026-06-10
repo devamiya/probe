@@ -1,0 +1,56 @@
+{
+  "id": "6ms3r",
+  "flowName": "my-third-flow",
+  "mode": "replay",
+  "startedAt": "2026-06-09T22:24:06.810Z",
+  "completedAt": "2026-06-09T22:24:37.652Z",
+  "duration": 30841,
+  "steps": [
+    {
+      "stepId": "recorded-1-syux6o",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "button"
+      },
+      "success": true,
+      "duration": 552,
+      "screenshot": ".probe/reports/step-2yn30m-1.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-2-24zdems",
+      "order": 2,
+      "action": "click_element",
+      "params": {
+        "selector": "a"
+      },
+      "success": false,
+      "duration": 30288,
+      "screenshot": ".probe/reports/heal-attempt-2yn30m-2.png",
+      "error": "page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('a')\n    - locator resolved to 153 elements. Proceeding with the first one: <a href=\"#main\" aria-disabled=\"false\" class=\"fk205of1vfdbab1 o5g3ebd1vfdbab0 hdvm5et1vfdbab5 nmst0ts1vfdbab3 onjb3cd1vfdbab7 fjkrdh61d6nc7e0 sc-8d9e81cb-0 UkXgX\">…</a>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    7 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n    4 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div lang=\"en\" class=\"h-100\">…</div> from <main id=\"main\" class=\"sc-6ffe4c39-0 biCGUD\">…</main> subtree intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <footer role=\"contentinfo\">…</footer> intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <div lang=\"en\" class=\"h-100\">…</div> from <main id=\"main\" class=\"sc-6ffe4c39-0 biCGUD\">…</main> subtree intercepts pointer events\n  42 × retrying click action\n       - waiting 500ms\n       - waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n  - retrying click action\n    - waiting 500ms\n",
+      "healed": false
+    }
+  ],
+  "summary": {
+    "total": 4,
+    "passed": 1,
+    "failed": 1,
+    "healed": 0,
+    "skipped": 2
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "description": "Step 2 (click_element) failed: page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('a')\n    - locator resolved to 153 elements. Proceeding with the first one: <a href=\"#main\" aria-disabled=\"false\" class=\"fk205of1vfdbab1 o5g3ebd1vfdbab0 hdvm5et1vfdbab5 nmst0ts1vfdbab3 onjb3cd1vfdbab7 fjkrdh61d6nc7e0 sc-8d9e81cb-0 UkXgX\">…</a>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    7 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n    4 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div lang=\"en\" class=\"h-100\">…</div> from <main id=\"main\" class=\"sc-6ffe4c39-0 biCGUD\">…</main> subtree intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <footer role=\"contentinfo\">…</footer> intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <div lang=\"en\" class=\"h-100\">…</div> from <main id=\"main\" class=\"sc-6ffe4c39-0 biCGUD\">…</main> subtree intercepts pointer events\n  42 × retrying click action\n       - waiting 500ms\n       - waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <header class=\"sc-9c933be-0 cTqETl\">…</header> intercepts pointer events\n  - retrying click action\n    - waiting 500ms\n",
+      "stepOrder": 2,
+      "selector": "a",
+      "screenshot": ".probe/reports/heal-attempt-2yn30m-2.png"
+    }
+  ],
+  "screenshots": [
+    ".probe/reports/step-2yn30m-1.png",
+    ".probe/reports/heal-attempt-2yn30m-2.png"
+  ],
+  "aiReasoning": []
+}

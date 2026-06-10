@@ -1,0 +1,16 @@
+{
+  "id": "id1s5",
+  "name": "my-eighth-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T22:39:38.554Z",
+  "updatedAt": "2026-06-09T22:39:38.555Z",
+  "baseUrl": "https://chase.com",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "04vkmn",
+  "name": "my-seventh-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T22:37:52.121Z",
+  "updatedAt": "2026-06-09T22:37:52.121Z",
+  "baseUrl": "https://chase.com",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}

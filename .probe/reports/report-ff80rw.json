@@ -1,0 +1,126 @@
+{
+  "id": "ff80rw",
+  "flowName": "my-test-flow",
+  "mode": "replay",
+  "startedAt": "2026-06-09T22:05:51.822Z",
+  "completedAt": "2026-06-09T22:06:52.601Z",
+  "duration": 60778,
+  "steps": [
+    {
+      "stepId": "recorded-1-ckt4mg",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "#mode-tab-upload"
+      },
+      "success": true,
+      "duration": 153,
+      "screenshot": ".probe/reports/step-8nicgc-1.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-2-rke8e",
+      "order": 2,
+      "action": "type_text",
+      "params": {
+        "selector": "#file-input",
+        "text": "C:\\fakepath\\sample_bank_statement.pdf"
+      },
+      "success": true,
+      "duration": 182,
+      "screenshot": ".probe/reports/step-8nicgc-2.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-3-b1w8nh",
+      "order": 3,
+      "action": "click_element",
+      "params": {
+        "selector": "#risk-low"
+      },
+      "success": true,
+      "duration": 96,
+      "screenshot": ".probe/reports/step-8nicgc-3.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-4-y2m2xl",
+      "order": 4,
+      "action": "click_element",
+      "params": {
+        "selector": "#timeline-short"
+      },
+      "success": true,
+      "duration": 100,
+      "screenshot": ".probe/reports/step-8nicgc-4.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-5-mwx1l",
+      "order": 5,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-name",
+        "text": "car"
+      },
+      "success": true,
+      "duration": 84,
+      "screenshot": ".probe/reports/step-8nicgc-5.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-6-o96et",
+      "order": 6,
+      "action": "type_text",
+      "params": {
+        "selector": "#goal-amount",
+        "text": "30000"
+      },
+      "success": true,
+      "duration": 85,
+      "screenshot": ".probe/reports/step-8nicgc-6.png",
+      "healed": false
+    },
+    {
+      "stepId": "recorded-7-2kl0n7",
+      "order": 7,
+      "action": "click_element",
+      "params": {
+        "selector": "#submit-btn"
+      },
+      "success": false,
+      "duration": 60078,
+      "screenshot": ".probe/reports/heal-attempt-8nicgc-7.png",
+      "error": "page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#submit-btn')\n    - locator resolved to <button disabled id=\"submit-btn\" class=\"btn-primary\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n",
+      "healed": true
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "passed": 6,
+    "failed": 1,
+    "healed": 1,
+    "skipped": 0
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "description": "Step 7 (click_element) failed: page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#submit-btn')\n    - locator resolved to <button disabled id=\"submit-btn\" class=\"btn-primary\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n",
+      "stepOrder": 7,
+      "selector": "#submit-btn",
+      "screenshot": ".probe/reports/heal-attempt-8nicgc-7.png"
+    }
+  ],
+  "screenshots": [
+    ".probe/reports/step-8nicgc-1.png",
+    ".probe/reports/step-8nicgc-2.png",
+    ".probe/reports/step-8nicgc-3.png",
+    ".probe/reports/step-8nicgc-4.png",
+    ".probe/reports/step-8nicgc-5.png",
+    ".probe/reports/step-8nicgc-6.png",
+    ".probe/reports/heal-attempt-8nicgc-7.png"
+  ],
+  "aiReasoning": [
+    "Self-healed 1 broken selector(s)"
+  ]
+}

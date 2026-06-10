@@ -1,0 +1,74 @@
+{
+  "id": "2yn30m",
+  "name": "my-third-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T22:23:00.975Z",
+  "updatedAt": "2026-06-09T22:23:00.976Z",
+  "baseUrl": "https://chase.com",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [
+    {
+      "id": "recorded-1-syux6o",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "button"
+      },
+      "intent": "Click button button",
+      "element": {
+        "role": "button",
+        "name": "button",
+        "selector": "button"
+      }
+    },
+    {
+      "id": "recorded-2-24zdems",
+      "order": 2,
+      "action": "click_element",
+      "params": {
+        "selector": "a"
+      },
+      "intent": "Click a a",
+      "element": {
+        "role": "button",
+        "name": "a",
+        "selector": "a"
+      }
+    },
+    {
+      "id": "recorded-3-51e7f",
+      "order": 3,
+      "action": "click_element",
+      "params": {
+        "selector": "a"
+      },
+      "intent": "Click a a",
+      "element": {
+        "role": "button",
+        "name": "a",
+        "selector": "a"
+      }
+    },
+    {
+      "id": "recorded-4-wg6g8",
+      "order": 4,
+      "action": "type_text",
+      "params": {
+        "selector": "#applicant-taxIdentifier-input-field-input",
+        "text": "•••-••-••••"
+      },
+      "intent": "Type into input #applicant-taxIdentifier-input-field-input",
+      "element": {
+        "role": "textbox",
+        "name": "#applicant-taxIdentifier-input-field-input",
+        "selector": "#applicant-taxIdentifier-input-field-input"
+      }
+    }
+  ],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}

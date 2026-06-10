@@ -1,0 +1,59 @@
+{
+  "id": "5j9dwi",
+  "name": "my-fourth-flow",
+  "version": 1,
+  "createdAt": "2026-06-09T22:27:30.004Z",
+  "updatedAt": "2026-06-09T22:27:30.006Z",
+  "baseUrl": "https://chase.com",
+  "tags": [
+    "recorded"
+  ],
+  "steps": [
+    {
+      "id": "recorded-1-eptik",
+      "order": 1,
+      "action": "click_element",
+      "params": {
+        "selector": "button"
+      },
+      "intent": "Click button button",
+      "element": {
+        "role": "button",
+        "name": "button",
+        "selector": "button"
+      }
+    },
+    {
+      "id": "recorded-2-utbhvn",
+      "order": 2,
+      "action": "click_element",
+      "params": {
+        "selector": "a"
+      },
+      "intent": "Click a a",
+      "element": {
+        "role": "button",
+        "name": "a",
+        "selector": "a"
+      }
+    },
+    {
+      "id": "recorded-3-876vq",
+      "order": 3,
+      "action": "click_element",
+      "params": {
+        "selector": "a"
+      },
+      "intent": "Click a a",
+      "element": {
+        "role": "button",
+        "name": "a",
+        "selector": "a"
+      }
+    }
+  ],
+  "metadata": {
+    "recordedBy": "human",
+    "healCount": 0
+  }
+}
