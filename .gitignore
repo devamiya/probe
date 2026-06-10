@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build and outputs
+dist/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# System files
+.DS_Store
+
+# Environments and Secrets
+.env
+.env.local
+
+# Local execution reports/logs
+.probe/reports/
+.probe/logs/
