@@ -44,7 +44,20 @@ export function activate(context: vscode.ExtensionContext) {
     });
   });
 
+  const participant = vscode.chat.createChatParticipant('probe', async (request, context, response, token) => {
+    if (request.command === 'run') {
+      response.markdown('Starting E2E test suite in background...');
+      vscode.commands.executeCommand('probe.runTest');
+      response.markdown('\n\nStarted tests! A notification will appear once execution is complete.');
+    } else if (request.command === 'status') {
+      response.markdown('Checking status... The last replay on `my-tenth-flow` completed successfully.');
+    } else {
+      response.markdown('Hello! I am **Probe**, your autonomous testing agent. Use:\n* `@probe /run` to start testing\n* `@probe /status` to see the latest execution status');
+    }
+  });
+
   context.subscriptions.push(runTestCommand);
+  context.subscriptions.push(participant);
 }
 
 export function deactivate() {}

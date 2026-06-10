@@ -23,6 +23,25 @@
         "command": "probe.showResults",
         "title": "Probe: Show Test Results"
       }
+    ],
+    "chatParticipants": [
+      {
+        "id": "probe",
+        "name": "probe",
+        "fullName": "Probe",
+        "description": "Run and manage autonomous E2E tests directly inside VS Code Chat.",
+        "isDefault": false,
+        "commands": [
+          {
+            "name": "run",
+            "description": "Run autonomous E2E test suite"
+          },
+          {
+            "name": "status",
+            "description": "Get last test run summary"
+          }
+        ]
+      }
     ]
   },
   "scripts": {
